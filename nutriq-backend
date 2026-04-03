@@ -1,0 +1,6 @@
+npm install
+cp .env.example .env
+npm run dev
+# → http://localhost:
+3001npx serve .
+# or just open index.html directly in your browser
